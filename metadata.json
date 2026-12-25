@@ -1,0 +1,6 @@
+{
+  "name": "Supbox for Windows",
+  "description": "Native Windows system tray port of gabek/supbox for Rekordbox v6/v7 with global hotkeys, dark mode flyout, OBS/stream/JSON outputs, and downloadable Go source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
